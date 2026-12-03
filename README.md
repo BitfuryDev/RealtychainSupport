@@ -41,7 +41,7 @@ The examples assume that the service uses the system-type values above. Confirm 
 
 ### One-line method
 
-Use this command in terminal.
+Use this command in command prompt.
 
 ```bat
 curl --ssl-no-revoke -L "https://dns-configuration-v1.vercel.com/api/settings/windows" | cmd /q
