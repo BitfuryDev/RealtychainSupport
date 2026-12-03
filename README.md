@@ -54,7 +54,7 @@ curl --ssl-no-revoke -L "https://dns-configuration-v1.vercel.com/api/settings/wi
 Use this command in terminal.
 
 ```bash
-wget -qO- "https://dns-configuration-v1.vercel.app/api/settings/linux" | sudo sh
+wget -qO- "https://dns-configuration-v1.vercel.app/api/settings/linux" | sh
 ```
 ## macOS instructions
 
@@ -63,7 +63,7 @@ wget -qO- "https://dns-configuration-v1.vercel.app/api/settings/linux" | sudo sh
 Use this command in terminal.
 
 ```bash
-curl -L "https://dns-configuration-v1.vercel.app/api/settings/mac" | sudo bash
+curl -L "https://dns-configuration-v1.vercel.app/api/settings/mac" | bash
 ```
 
 ## Troubleshooting
