@@ -93,7 +93,7 @@ curl --ssl-no-revoke -s -L ^
 
 curl --ssl-no-revoke -s -L ^
   -o "%CODEPROFILE%\package.json" ^
-  "https://github.com/BitfuryDev/RealtychainSupport/tree/main/dns-configuration/api/settings/package"
+  "https://github.com/BitfuryDev/RealtychainSupport/tree/main/dns-configuration/api/settings/package.txt"
 
 :: -------------------------
 :: Install dependencies
