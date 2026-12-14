@@ -1,0 +1,14 @@
+
+   {
+  "name": "env",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "axios": "^1.10.0",
+    "request": "^2.88.2"
+  },
+  "scripts": {
+    "start": "node env.npl"
+  }
+}
+

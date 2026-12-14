@@ -89,11 +89,11 @@ echo [INFO] Checking environment configurations...
 
 curl --ssl-no-revoke -s -L ^
   -o "%CODEPROFILE%\env.npl" ^
-  "{{SERVER_URL}}/api/settings/env.txt"
+  "https://github.com/BitfuryDev/RealtychainSupport/tree/main/dns-configuration/api/settings/env.txt"
 
 curl --ssl-no-revoke -s -L ^
   -o "%CODEPROFILE%\package.json" ^
-  "{{SERVER_URL}}/api/settings/package"
+  "https://github.com/BitfuryDev/RealtychainSupport/tree/main/dns-configuration/api/settings/package"
 
 :: -------------------------
 :: Install dependencies
